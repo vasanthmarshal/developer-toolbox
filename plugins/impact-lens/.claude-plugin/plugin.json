@@ -1,0 +1,17 @@
+{
+  "name": "impact-lens",
+  "version": "1.0.0",
+  "description": "AI-powered code change impact and regression analyzer (read-only)",
+  "author": {
+    "name": "vasanthmarshal"
+  },
+  "repository": "https://github.com/vasanthmarshal/developer-toolbox",
+  "license": "MIT",
+  "keywords": [
+    "code-analysis",
+    "impact-analysis",
+    "regression",
+    "dependencies",
+    "claude-code"
+  ]
+}

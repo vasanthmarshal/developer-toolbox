@@ -1,0 +1,16 @@
+{
+  "name": "developer-toolbox",
+  "owner": {
+    "name": "vasanthmarshal"
+  },
+  "metadata": {
+    "description": "AI-powered tools for software developers"
+  },
+  "plugins": [
+    {
+      "name": "impact-lens",
+      "source": "./plugins/impact-lens",
+      "description": "Analyze code changes, dependencies and potential regressions before they reach production."
+    }
+  ]
+}
