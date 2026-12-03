@@ -28,7 +28,7 @@ Delegate the deep analysis to the `change-impact-analyzer` agent, passing it the
 5. **Check state and integrations.** Database reads/writes, state, caching, queues, external APIs, and business workflows touched directly or indirectly.
 6. **Consider existing data.** Records, sessions, and in-progress transactions created before this change.
 7. **Probe edge cases.** Nulls, empty inputs, concurrency, retries, ordering, backward compatibility.
-8. **Produce the report** using the template in `references/impact-analysis-guidelines.md` (in this plugin's directory).
+8. **Produce the report** using the template at `${CLAUDE_PLUGIN_ROOT}/references/impact-analysis-guidelines.md`. Pass this absolute path to the agent and tell it to Read that file first. The path is relative to the plugin, not the user's project, so do not resolve it against the current working directory. If the file cannot be read, say so explicitly before using a fallback layout.
 
 ## Evidence standard
 

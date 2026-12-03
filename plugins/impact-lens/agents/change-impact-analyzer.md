@@ -35,4 +35,4 @@ Mark every finding as **Confirmed** (cite `path:line`), **Potential risk** (stat
 
 ## Report format
 
-Follow the template in `references/impact-analysis-guidelines.md`. Return only the report.
+Read the report template first, using the absolute path the caller gave you (`${CLAUDE_PLUGIN_ROOT}/references/impact-analysis-guidelines.md`). It lives in the plugin directory, not the user's project, so a relative path will not resolve. If you cannot read it, state that at the top of the report, then use a generic layout. Return only the report.
